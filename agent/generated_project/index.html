@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ColorfulTodo</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <div class="todo-app">
+    <header>
+      <h1>ColorfulTodo</h1>
+      <!-- Theme selector; options can be expanded as needed -->
+      <select id="theme-select" aria-label="Select theme">
+        <option value="light">Light</option>
+        <option value="dark">Dark</option>
+        <option value="solarized">Solarized</option>
+        <!-- Add more themes here -->
+      </select>
+    </header>
+
+    <main>
+      <section class="input-area">
+        <input id="new-task-input" type="text" placeholder="What needs to be done?" autocomplete="off" aria-label="New task" />
+        <button id="add-task-btn" aria-label="Add task">Add</button>
+      </section>
+
+      <nav class="filters">
+        <button data-filter="all" class="filter-btn active">All</button>
+        <button data-filter="active" class="filter-btn">Active</button>
+        <button data-filter="completed" class="filter-btn">Completed</button>
+      </nav>
+
+      <!-- Task list placeholder; items will be injected by app.js -->
+      <ul id="task-list" class="task-list" aria-live="polite" role="list">
+        <!-- Example of a task item structure (styled via CSS classes):
+        <li class="task-item">
+          <span class="drag-handle">☰</span> <!-- drag handle -->
+          <input type="checkbox" class="task-checkbox" />
+          <span class="task-text">Sample task</span>
+          <button class="delete-btn">✕</button>
+        </li>
+        -->
+      </ul>
+    </main>
+
+    <footer>
+      <p>Press <kbd>Enter</kbd> to add a task. Use <kbd>Ctrl+←/→</kbd> to switch filters.</p>
+    </footer>
+  </div>
+</body>
+</html>
